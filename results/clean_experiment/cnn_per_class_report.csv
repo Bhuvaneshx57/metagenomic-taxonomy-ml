@@ -1,0 +1,10 @@
+,precision,recall,f1-score,support
+Bacteroides,0.6826,0.5724,0.6227,2250.0
+Clostridioides,0.6216,0.8067,0.7021,2250.0
+Clostridium,0.4597,0.3929,0.4237,2250.0
+Faecalibacterium,0.8479,0.7978,0.8221,2250.0
+Salmonella,0.7453,0.8831,0.8084,2250.0
+Streptococcus,0.8098,0.7151,0.7595,2250.0
+accuracy,0.6947,0.6947,0.6947,0.6947
+macro avg,0.6945,0.6947,0.6897,13500.0
+weighted avg,0.6945,0.6947,0.6897,13500.0

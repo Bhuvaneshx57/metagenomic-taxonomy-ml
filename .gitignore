@@ -1,0 +1,67 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Trained models and checkpoints
+models/
+checkpoints/
+results/models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter and temporary files
+.ipynb_checkpoints/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# All raw and processed datasets
+data/raw/
+data/processed/
+
+# Model files and checkpoints
+models/
+checkpoints/
+results/models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.npy
+*.npz
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Temporary files and logs
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

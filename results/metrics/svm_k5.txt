@@ -1,0 +1,15 @@
+Model: Linear SVM
+k: 5
+C: 1.0
+Train samples: 21000
+Validation samples: 4500
+Test samples: 4500
+Features: 512
+Training time: 34.813834
+Validation accuracy: 0.215778
+Validation macro-F1: 0.207062
+Validation weighted-F1: 0.207062
+Test accuracy: 0.215111
+Test macro-F1: 0.207173
+Test weighted-F1: 0.207173
+Test prediction time: 0.007680

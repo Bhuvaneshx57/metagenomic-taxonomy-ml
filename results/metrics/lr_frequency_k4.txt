@@ -1,0 +1,16 @@
+Model: Logistic Regression
+Feature representation: Normalized k-mer frequencies
+k: 4
+C: 1.0
+Train samples: 21000
+Validation samples: 4500
+Test samples: 4500
+Features: 136
+Training time: 0.792054
+Validation accuracy: 0.226889
+Validation macro-F1: 0.175347
+Validation weighted-F1: 0.175347
+Test accuracy: 0.222222
+Test macro-F1: 0.174653
+Test weighted-F1: 0.174653
+Test prediction time: 0.008617

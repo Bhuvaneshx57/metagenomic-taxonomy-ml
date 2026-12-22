@@ -1,0 +1,14 @@
+Model: Multinomial Naive Bayes
+k: 6
+Train samples: 21000
+Validation samples: 4500
+Test samples: 4500
+Features: 2080
+Training time: 0.045646
+Validation accuracy: 0.222222
+Validation macro-F1: 0.165429
+Validation weighted-F1: 0.165429
+Test accuracy: 0.220889
+Test macro-F1: 0.167837
+Test weighted-F1: 0.167837
+Test prediction time: 0.005155

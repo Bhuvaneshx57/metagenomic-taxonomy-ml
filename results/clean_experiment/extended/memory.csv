@@ -1,0 +1,7 @@
+model,k,train_matrix_MB,fit_peak_MB,predict_peak_MB
+Naive Bayes,6,174.72,351.663067,75.09744
+Logistic Regression,6,174.72,311.456268,66.704792
+Linear SVM,6,174.72,311.456196,66.704792
+Random Forest,4,11.424,32.925745,6.454819
+HistGradientBoosting,5,43.008,314.818404,27.999409
+KNN,4,11.424,70.448604,1138.928014

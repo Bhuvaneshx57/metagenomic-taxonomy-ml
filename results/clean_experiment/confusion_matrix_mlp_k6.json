@@ -1,0 +1,1 @@
+{"classes": ["Bacteroides", "Clostridioides", "Clostridium", "Faecalibacterium", "Salmonella", "Streptococcus"], "confusion_counts_5_seeds": [[2928, 47, 283, 108, 152, 232], [52, 2947, 550, 8, 23, 170], [389, 711, 2309, 68, 42, 231], [150, 7, 79, 3333, 89, 92], [129, 26, 50, 95, 3372, 78], [224, 202, 201, 43, 64, 3016]]}

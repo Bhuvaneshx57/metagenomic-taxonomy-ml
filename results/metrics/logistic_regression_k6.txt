@@ -1,0 +1,14 @@
+Model: Logistic Regression
+k: 6
+Train samples: 21000
+Validation samples: 4500
+Test samples: 4500
+Features: 2080
+Training time: 19.310664
+Validation accuracy: 0.194667
+Validation macro-F1: 0.192645
+Validation weighted-F1: 0.192645
+Test accuracy: 0.207333
+Test macro-F1: 0.206293
+Test weighted-F1: 0.206293
+Test prediction time: 0.010751
